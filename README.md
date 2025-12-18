@@ -1,4 +1,5 @@
 # mai-docker-app
+```
 Стек технологий
 
 Python 3.11
@@ -10,8 +11,9 @@ Uvicorn
 Jinja2
 
 Docker
+```
 
-
+```
 Dockerfile
 
 Для сборки образа используется базовый образ python:3.11-slim.
@@ -36,3 +38,4 @@ docker run -p 8000:8000 mai-docker-app
 docker run -p 8000:8000 \
   -v $(pwd)/app:/app/app \
   mai-docker-app
+```
